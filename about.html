@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Terrell's Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <div class="nav-left" id="navLeft">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About Me</a>
+        <a href="cv.html" class="nav-link">CV</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-toggle" id="projectsDropdown">Projects &#x25BC;</button>
+          <div class="dropdown-menu" aria-labelledby="projectsDropdown">
+            <a href="https://github.com/terrellzen" target="_blank" class="dropdown-item">GitHub Projects</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-right" id="navRight">
+        <a href="cvs/cv_en.pdf" class="download-btn" download>English CV</a>
+        <a href="cvs/cv_de.pdf" class="download-btn" download>German CV</a>
+        <button id="toggle-lang">Deutsch</button>
+      </div>
+    </nav>
+  </header>
+  
+  <main>
+    <h2 data-en="About Me" data-de="Über mich">About Me</h2>
+    <p id="about-text">
+      I'm a Software Technology graduate with a passion for building modern, efficient solutions. In my free time, I explore emerging technologies, develop personal projects, and continuously sharpen my skills. I run a variety of self-hosted applications because I enjoy tinkering, automating tasks, and discovering new ways tech can simplify life. <br><br>
+      My journey into technology began in high school, where I took an introductory course in computer technologies. That's when I built my first website—and realized how much I loved the diverse and ever-evolving world of tech. Initially pursuing a degree in criminal justice, I made a pivotal decision to switch paths and enrolled in the Computer Software Technology program at the University of Arizona Global Campus. That shift marked the beginning of my career in IT. <br><br>
+      After graduating, I spent time substitute teaching at the high school level, including a semester-long role as a permanent sub. This experience helped me develop strong communication skills and the confidence to speak effectively in front of diverse audiences. <br><br>
+      My first role in the IT sector was at TaxSlayer, where I gained hands-on experience in software development. I worked with languages like C# and frameworks such as .NET and React.js, applying both my academic knowledge and self-taught skills. The position operated within an Agile/Scrum environment, involving daily standups, weekly deliverables, and close collaboration with state agencies to test and approve software functionality. I also became proficient in Azure package management and pre-deployment testing. <br><br>
+      Later, I relocated to New York and joined All-Mode Communications, diving deeper into the telecom side of IT. Though my title was Installation Technician, the role was expansive and transformative. I handled everything from running Ethernet cables and configuring VLANs for secure VoIP communication, to setting up and maintaining Windows servers and VMware machines. I collaborated with IT admin teams on upgrades and even developed in-house tools to streamline operations and create custom solutions for clients. This role sharpened my problem-solving skills and exposed me to real-world customer support scenarios, often involving unique and complex challenges. <br><br>
+      Now, I'm returning to my birthplace in Germany to pursue the next chapter of my career. With recent changes in citizenship laws, I'm in the process of reclaiming my German citizenship through family declaration—opening new doors for professional growth and international collaboration.
+    </p>
+
+    <h2 data-en="Hobbies" data-de="Hobbys">Hobbies</h2>
+    <ul id="hobbies-list">
+      <li>Coding personal projects</li>
+      <li>Exploring New Technologies and Devices</li>
+      <li>3D printing and design</li>
+      <li>Learning German</li>
+      <li>Exploring cloud and server setups</li>
+      <li>Self Hosting</li>
+      <li>American Football</li>
+      <li>Gaming</li>
+      <li>Traveling</li>
+    </ul>
+  </main>
+  
+  <footer>
+    &copy; 2025 Terrell Sampson
+  </footer>
+</body>
+</html>

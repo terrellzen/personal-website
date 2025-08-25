@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV | Terrell's Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <div class="nav-left" id="navLeft">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Me</a>
+        <a href="cv.html" class="nav-link active">CV</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-toggle" id="projectsDropdown">Projects &#x25BC;</button>
+          <div class="dropdown-menu" aria-labelledby="projectsDropdown">
+            <a href="https://github.com/terrellzen" target="_blank" class="dropdown-item">GitHub Projects</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="nav-right" id="navRight">
+        <a href="cvs/cv_en.pdf" class="download-btn" download>English CV</a>
+        <a href="cvs/cv_de.pdf" class="download-btn" download>German CV</a>
+        <button id="toggle-lang">Deutsch</button>
+      </div>
+    </nav>
+  </header>
+  
+  <main>
+    <h2 data-en="Work Experience" data-de="Berufserfahrung">Work Experience</h2>
+    
+    <section id="allmode" class="job">
+      <h3 data-en="Install Technician - All-Mode Communications" data-de="Installationstechniker - All-Mode Communications">Install Technician - All-Mode Communications</h3>
+      <p>As an Installation Technician at All-Mode Communications, I was responsible for deploying and maintaining both premise-based and hosted VoIP phone systems. This included configuring Windows Server environments for Mitel voice software, setting up VLANs for secure communication, and troubleshooting network issues. I provided end-to-end technical support for VoIP phones, servers, and software configurations, while also running and certifying Ethernet cabling across commercial sites. My role involved collaborating with IT admin teams to perform upgrades and ensure infrastructure reliability. I also developed internal tools to streamline operations and delivered tailored solutions for clients with unique technical requirements.</p>
+    </section>
+
+    <section id="taxslayer" class="job">
+      <h3 data-en="State Developer - TaxSlayer" data-de="Staatsentwickler - TaxSlayer">State Developer - TaxSlayer</h3>
+      <p>At TaxSlayer, I contributed to the full software development lifecycle using Microsoft and open-source technologies. My responsibilities included designing, coding, testing, and debugging applications in C# and React.js, while integrating backend systems with modern front-end frameworks. I collaborated with developers and QA teams on code reviews and enhancements, and worked closely with state agencies to validate software functionality and ensure compliance with government standards. Operating within an Agile/Scrum environment, I participated in daily standups and sprint planning, and gained hands-on experience with Azure DevOps, version control, and pre-deployment testing. I also maintained technical documentation and supported application troubleshooting.</p>
+    </section>
+
+    <h2 data-en="Education" data-de="Ausbildung">Education</h2>
+    <section id="education">
+      <p>Bachelor's degree in Computer Software Technology - University of Arizona Global Campus</p>
+    </section>
+
+    <h2 data-en="Skills" data-de="Ausbildung">Skills</h2>
+    <section id="skills">
+      <div id="skills-container" class="skills-carousel">
+        <button class="carousel-btn prev-btn" aria-label="Previous skill">&lt;</button>
+        <button class="carousel-btn next-btn" aria-label="Next skill">&gt;</button>
+
+        <div class="carousel-item" id="skill-csharp">
+          <h3>C#</h3>
+          <p>C# was my primary language at TaxSlayer, surprisingly learned overnight before an interview. It quickly became a language I mastered and used extensively in professional projects.</p>
+        </div>
+        <div class="carousel-item" id="skill-critical-thinking">
+          <h3>Critical Thinking</h3>
+          <p>I consistently apply strong analytical skills, often devising innovative solutions during studies and optimizing workflows at work.</p>
+        </div>
+        <div class="carousel-item" id="skill-html-css-js">
+          <h3>HTML, CSS, Javascript</h3>
+          <p>Through building multiple personal websites and professional experience, I have developed strong skills in core web technologies essential for effective and responsive designs.</p>
+        </div>
+        <div class="carousel-item" id="skill-listener">
+          <h3>Listener</h3>
+          <p>I practice attentive listening and objective analysis, enabling meaningful feedback and meaningful collaboration.</p>
+        </div>
+        <div class="carousel-item" id="skill-networking">
+          <h3>Networking (Firewalls, VLANs, DNS, etc.)</h3>
+          <p>Developed strong networking skills through professional tasks and personal labs, including VPNs, zero trust networks, and wired/wireless setups ensuring security and reliability.</p>
+        </div>
+        <div class="carousel-item" id="skill-python">
+          <h3>Python</h3>
+          <p>Python was fundamental in my studies, forming the basis of many school projects. Additionally, I have completed several personal projects using Python, building a solid multi-year experience.</p>
+        </div>
+        <div class="carousel-item" id="skill-quick-learner">
+          <h3>Quick Learner</h3>
+          <p>Praised for my ability to rapidly acquire new skills—from programming languages to deploying websites—driven by an eager and motivated mindset.</p>
+        </div>
+        <div class="carousel-item" id="skill-reactjs">
+          <h3>React.js</h3>
+          <p>I first learned React by creating a mini accounting game during an impromptu coding challenge. My experience at TaxSlayer further strengthened my expertise using React in production environments.</p>
+        </div>
+        <div class="carousel-item" id="skill-restfulapi">
+          <h3>Restful API</h3>
+          <p>Primarily engaged with Restful APIs in personal projects for hobby and learning purposes.</p>
+        </div>
+        <div class="carousel-item" id="skill-sql">
+          <h3>SQL</h3>
+          <p>Extensive experience working with SQL on personal projects and self-hosted applications like NextCloud. At All-Mode, I occasionally accessed databases directly to troubleshoot and update systems.</p>
+        </div>
+        <div class="carousel-item" id="skill-version-control">
+          <h3>Version Control</h3>
+          <p>I manage most projects with Git, building a solid foundation that includes exposure to Azure DevOps version control practices from my time at TaxSlayer.</p>
+        </div>
+        <div class="carousel-item" id="skill-virtual-machines">
+          <h3>Virtual Machines</h3>
+          <p>Experienced with virtual machine deployment and management, including building a powerful home Proxmox server and configuring VMware for VoIP at work.</p>
+        </div>
+        <div class="carousel-item" id="skill-windows-server">
+          <h3>Windows Server</h3>
+          <p>At All-Mode, I deployed numerous physical and virtual Windows servers for voice systems, adapting quickly to new challenges such as custom driver installs and Active Directory configurations.</p>
+        </div>
+        <div class="carousel-item" id="skill-xml">
+          <h3>XML</h3>
+          <p>Used XML in TaxSlayer projects as well as in personal projects for data import/export beyond traditional SQL databases.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="cv-downloads">
+      <a href="cvs/cv_en.pdf" class="download-btn" download>Download English CV</a>
+      <a href="cvs/cv_de.pdf" class="download-btn" download>Download German CV</a>
+    </div>
+  </main>
+  
+  <footer>
+    &copy; 2025 Terrell Sampson
+  </footer>
+</body>
+</html>
